@@ -1,0 +1,503 @@
+/* =========================
+   GOOGLE FONT STYLING
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(20px);
+    background:rgba(255,255,255,0.08);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-icon{
+    font-size:32px;
+    animation:float 3s infinite;
+}
+
+.logo span{
+    font-size:22px;
+    font-weight:600;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    position:relative;
+}
+
+nav ul li a:hover{
+    color:#60a5fa;
+}
+
+nav ul li a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#60a5fa;
+    transition:.4s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:120px 10%;
+    gap:50px;
+}
+
+.hero-content{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content span{
+    color:#60a5fa;
+}
+
+.typing{
+    font-size:22px;
+    overflow:hidden;
+    white-space:nowrap;
+    border-right:3px solid white;
+    width:0;
+    animation:
+    typing 4s steps(40,end) forwards,
+    blink .8s infinite;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+    background:#60a5fa;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 10px 30px rgba(96,165,250,.5);
+}
+
+/* =========================
+   AVATAR
+========================= */
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.avatar{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:140px;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.15);
+
+    animation:float 4s ease-in-out infinite;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+
+.glass-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+}
+
+.glass-card:hover{
+    transform:translateY(-10px);
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.stat-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    transition:.4s;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+}
+
+.stat-card h3{
+    color:#60a5fa;
+    font-size:35px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.progress{
+    height:12px;
+    background:rgba(255,255,255,.2);
+    border-radius:20px;
+    margin-bottom:25px;
+}
+
+.progress span{
+    display:block;
+    height:100%;
+    border-radius:20px;
+    background:#60a5fa;
+    animation:grow 2s ease;
+}
+
+/* =========================
+   EDUCATION
+========================= */
+
+.education-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border-radius:20px;
+    padding:25px;
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card h3{
+    color:#60a5fa;
+    margin-bottom:10px;
+}
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+    border-left:3px solid #60a5fa;
+    padding-left:30px;
+    max-width:700px;
+    margin:auto;
+}
+
+.timeline-item{
+    margin-bottom:35px;
+    position:relative;
+}
+
+.timeline-item::before{
+    content:'';
+    width:15px;
+    height:15px;
+    background:#60a5fa;
+    border-radius:50%;
+    position:absolute;
+    left:-39px;
+    top:5px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+}
+
+.contact-box form{
+    margin-bottom:20px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#60a5fa;
+    font-weight:600;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   SCROLL DOWN
+========================= */
+
+.scroll-down{
+    margin-top:40px;
+}
+
+.scroll-down span{
+    display:block;
+    width:30px;
+    height:30px;
+    border-bottom:3px solid white;
+    border-right:3px solid white;
+    transform:rotate(45deg);
+    animation:scrollArrow 1.5s infinite;
+}
+
+/* =========================
+   REVEAL ANIMATION
+========================= */
+
+.reveal{
+    opacity:0;
+    transform:translateY(80px);
+    transition:1s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* =========================
+   TOP BUTTON
+========================= */
+
+.top-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#60a5fa;
+    color:black;
+    text-decoration:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(255,255,255,.05);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-20px);
+    }
+}
+
+@keyframes typing{
+    from{
+        width:0;
+    }
+    to{
+        width:100%;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
+
+@keyframes grow{
+    from{
+        width:0;
+    }
+}
+
+@keyframes scrollArrow{
+    0%{
+        opacity:0;
+        transform:rotate(45deg) translate(-10px,-10px);
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+        transform:rotate(45deg) translate(10px,10px);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .typing{
+        font-size:18px;
+    }
+
+    .avatar{
+        width:220px;
+        height:220px;
+        font-size:100px;
+    }
+
+    section h2{
+        font-size:32px;
+    }
+}
